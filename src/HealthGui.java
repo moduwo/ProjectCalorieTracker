@@ -15,19 +15,20 @@ public class HealthGui extends Application {
 
         Label calorieLabel = new Label("Enter Calorie Goal:");
         TextField calorieInput = new TextField();
-        calorieInput.setPromptText("Enter Calorie goal");
+        calorieInput.setPromptText("Enter Calorie Goal");
 
-        Label mealLabel = new Label("Meal count for today?:");
+        Label mealLabel = new Label("Enter Meal Count For Today");
         TextField mealInput = new TextField();
-        mealInput.setPromptText("Enter Meal Goal");
+        mealInput.setPromptText("Enter Meal Count");
 
         HBox inputRow = new HBox(10);
         inputRow.getChildren().addAll(calorieLabel, calorieInput);
+
         HBox mealRow = new HBox(10);
         mealRow.getChildren().addAll(mealLabel, mealInput);
 
         VBox root = new VBox(20);
-        root.getChildren().addAll(title, inputRow);
+        root.getChildren().addAll(title, inputRow, mealRow);
 
         Scene scene = new Scene(root, 500, 500);
 

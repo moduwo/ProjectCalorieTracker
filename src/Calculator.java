@@ -1,12 +1,7 @@
 
 public class Calculator {
     public static String calculate(int goal, int[] meals) {
-
         int total = 0;
-
-        for (int c : meals) {
-            total += c;
-        }
 
         StringBuilder output = new StringBuilder();
 
